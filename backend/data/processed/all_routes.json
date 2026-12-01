@@ -5099,6 +5099,12 @@
         "City": "newtaipei",
         "OtherRouteName": null
     },
+    "新泰路口-松山高中": {
+        "RouteName": "新泰路口-松山高中",
+        "BusType": "跳蛙公車",
+        "City": "newtaipei",
+        "OtherRouteName": null
+    },
     "新莊-臺北車站": {
         "RouteName": "新莊-臺北車站",
         "BusType": "跳蛙公車",
