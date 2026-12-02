@@ -1,6 +1,6 @@
 {
     "taipei": [
-        "2026-12-01T01:15:10.074+08:00",
+        "2026-12-02T01:05:11.379+08:00",
         "86400",
         "TPE",
         {
@@ -78025,7 +78025,7 @@
         }
     ],
     "newtaipei": [
-        "2026-12-01T01:05:10.004+08:00",
+        "2026-12-02T02:35:53.050+08:00",
         "86400",
         "NWT",
         {
@@ -97614,7 +97614,7 @@
                     "OperatorID": "16252",
                     "SubRouteID": "157742",
                     "SubRouteName": {
-                        "Zh_tw": "F921假日去-繞圳頭至獅頭山",
+                        "Zh_tw": "F921假日往06:50繞圳頭至獅頭山公園(老街溫泉區)",
                         "En": "F921Holiday-06:50"
                     },
                     "FarePricingType": "SectionFare",
@@ -97706,7 +97706,7 @@
                     "OperatorID": "16252",
                     "SubRouteID": "157743",
                     "SubRouteName": {
-                        "Zh_tw": "F923假日去",
+                        "Zh_tw": "F923假日往08:10、09:50、11:30、14:20、16:10至金山醫院",
                         "En": "F923HolidayGO"
                     },
                     "FarePricingType": "SectionFare",
@@ -134068,7 +134068,7 @@
                     "OperatorID": "16252",
                     "SubRouteID": "159038",
                     "SubRouteName": {
-                        "Zh_tw": "F921假日去",
+                        "Zh_tw": "F921假日往08:30、10:10、12:00、14:20不繞圳頭至金山醫院",
                         "En": "F921HolidayGO"
                     },
                     "FarePricingType": "SectionFare",
@@ -147149,7 +147149,7 @@
                     "OperatorID": "16252",
                     "SubRouteID": "159469",
                     "SubRouteName": {
-                        "Zh_tw": "F921假日去-繞圳頭至金山",
+                        "Zh_tw": "F921假日往16:10繞圳頭至金山醫院",
                         "En": "F921Holiday-16:10"
                     },
                     "FarePricingType": "SectionFare",
@@ -147241,7 +147241,7 @@
                     "OperatorID": "16252",
                     "SubRouteID": "159470",
                     "SubRouteName": {
-                        "Zh_tw": "F921假日返",
+                        "Zh_tw": "F921假日返09:20、11:00、12:50、15:10金山醫院發車不繞圳頭",
                         "En": "F921HolidayBACK"
                     },
                     "FarePricingType": "SectionFare",
@@ -147333,7 +147333,7 @@
                     "OperatorID": "16252",
                     "SubRouteID": "159471",
                     "SubRouteName": {
-                        "Zh_tw": "F921假日返-獅頭山繞圳頭",
+                        "Zh_tw": "F921假日返07:40獅頭山公園(老街溫泉區)發車繞圳頭",
                         "En": "F921HolidayBACK-07:40"
                     },
                     "FarePricingType": "SectionFare",
@@ -147425,7 +147425,7 @@
                     "OperatorID": "16252",
                     "SubRouteID": "159472",
                     "SubRouteName": {
-                        "Zh_tw": "F921假日返-金山繞圳頭",
+                        "Zh_tw": "F921假日返17:10金山醫院發車繞圳頭",
                         "En": "F921HolidayBACK-17:10"
                     },
                     "FarePricingType": "SectionFare",
@@ -148345,7 +148345,7 @@
                     "OperatorID": "16252",
                     "SubRouteID": "159482",
                     "SubRouteName": {
-                        "Zh_tw": "F923假日去至野柳",
+                        "Zh_tw": "F923假日往06:20至野柳",
                         "En": "F923HolidayGO-06:20"
                     },
                     "FarePricingType": "SectionFare",
@@ -148437,7 +148437,7 @@
                     "OperatorID": "16252",
                     "SubRouteID": "159483",
                     "SubRouteName": {
-                        "Zh_tw": "F923假日返",
+                        "Zh_tw": "F923假日返09:00、10:40、12:20、15:10、17:10金山醫院發車",
                         "En": "F923HolidayBACK"
                     },
                     "FarePricingType": "SectionFare",
@@ -148529,7 +148529,7 @@
                     "OperatorID": "16252",
                     "SubRouteID": "159484",
                     "SubRouteName": {
-                        "Zh_tw": "F923假日返野柳發車",
+                        "Zh_tw": "F923假日返06:40野柳發車",
                         "En": "F923HolidayBACK-06:40"
                     },
                     "FarePricingType": "SectionFare",
