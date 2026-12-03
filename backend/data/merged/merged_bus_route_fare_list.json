@@ -1,6 +1,6 @@
 {
     "taipei": [
-        "2026-12-02T01:05:11.379+08:00",
+        "2026-12-04T01:05:10.413+08:00",
         "86400",
         "TPE",
         {
@@ -78025,7 +78025,7 @@
         }
     ],
     "newtaipei": [
-        "2026-12-02T02:35:53.050+08:00",
+        "2026-12-04T01:25:08.861+08:00",
         "86400",
         "NWT",
         {
@@ -94839,7 +94839,7 @@
                                     "DestinationStopID": "142649",
                                     "DestinationStopName": {
                                         "Zh_tw": "新北市界(瑞芳區)",
-                                        "En": "NewTapiei City Line (Ruifang Dist.)"
+                                        "En": "New Taipei City Line (Ruifang Dist.)"
                                     }
                                 }
                             }
@@ -120386,14 +120386,14 @@
                                     "OriginStopID": "177730",
                                     "OriginStopName": {
                                         "Zh_tw": "新北市界(瑞芳區)",
-                                        "En": "NewTapiei City Line (Ruifang Dist.)"
+                                        "En": "New Taipei City Line (Ruifang Dist.)"
                                     }
                                 },
                                 "FareBufferZoneDestination": {
                                     "DestinationStopID": "177730",
                                     "DestinationStopName": {
                                         "Zh_tw": "新北市界(瑞芳區)",
-                                        "En": "NewTapiei City Line (Ruifang Dist.)"
+                                        "En": "New Taipei City Line (Ruifang Dist.)"
                                     }
                                 }
                             }
@@ -155531,7 +155531,7 @@
                                     "DestinationStopID": "203098",
                                     "DestinationStopName": {
                                         "Zh_tw": "新北市界(瑞芳區)",
-                                        "En": "NewTapiei City Line (Ruifang Dist.)"
+                                        "En": "New Taipei City Line (Ruifang Dist.)"
                                     }
                                 }
                             }
@@ -155636,7 +155636,7 @@
                                     "OriginStopID": "203113",
                                     "OriginStopName": {
                                         "Zh_tw": "新北市界(瑞芳區)",
-                                        "En": "NewTapiei City Line (Ruifang Dist.)"
+                                        "En": "New Taipei City Line (Ruifang Dist.)"
                                     }
                                 },
                                 "FareBufferZoneDestination": {
@@ -162637,14 +162637,14 @@
                                     "OriginStopID": "209102",
                                     "OriginStopName": {
                                         "Zh_tw": "新北市界(瑞芳區)",
-                                        "En": "NewTapiei City Line (Ruifang Dist.)"
+                                        "En": "New Taipei City Line (Ruifang Dist.)"
                                     }
                                 },
                                 "FareBufferZoneDestination": {
                                     "DestinationStopID": "209102",
                                     "DestinationStopName": {
                                         "Zh_tw": "新北市界(瑞芳區)",
-                                        "En": "NewTapiei City Line (Ruifang Dist.)"
+                                        "En": "New Taipei City Line (Ruifang Dist.)"
                                     }
                                 }
                             }
@@ -162749,7 +162749,7 @@
                                     "OriginStopID": "209174",
                                     "OriginStopName": {
                                         "Zh_tw": "新北市界(瑞芳區)",
-                                        "En": "NewTapiei City Line (Ruifang Dist.)"
+                                        "En": "New Taipei City Line (Ruifang Dist.)"
                                     }
                                 },
                                 "FareBufferZoneDestination": {
@@ -162868,7 +162868,7 @@
                                     "DestinationStopID": "142649",
                                     "DestinationStopName": {
                                         "Zh_tw": "新北市界(瑞芳區)",
-                                        "En": "NewTapiei City Line (Ruifang Dist.)"
+                                        "En": "New Taipei City Line (Ruifang Dist.)"
                                     }
                                 }
                             }
@@ -162973,7 +162973,7 @@
                                     "OriginStopID": "209174",
                                     "OriginStopName": {
                                         "Zh_tw": "新北市界(瑞芳區)",
-                                        "En": "NewTapiei City Line (Ruifang Dist.)"
+                                        "En": "New Taipei City Line (Ruifang Dist.)"
                                     }
                                 },
                                 "FareBufferZoneDestination": {
