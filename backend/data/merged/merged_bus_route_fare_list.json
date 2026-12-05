@@ -1,6 +1,6 @@
 {
     "taipei": [
-        "2026-12-04T01:05:10.413+08:00",
+        "2026-12-05T01:05:09.930+08:00",
         "86400",
         "TPE",
         {
@@ -16502,25 +16502,6 @@
                                         "OriginStopName": {
                                             "Zh_tw": "復興南路口",
                                             "En": "Fuxing S. Rd. Entrance"
-                                        }
-                                    },
-                                    "FareBufferZoneDestination": {
-                                        "DestinationStopID": "22190",
-                                        "DestinationStopName": {
-                                            "Zh_tw": "青峰活動中心",
-                                            "En": "Qingfeng Activity Center"
-                                        }
-                                    }
-                                },
-                                {
-                                    "ZoneID": "",
-                                    "SectionSequence": "3",
-                                    "Direction": "1",
-                                    "FareBufferZoneOrigin": {
-                                        "OriginStopID": "22191",
-                                        "OriginStopName": {
-                                            "Zh_tw": "辛亥國小",
-                                            "En": "Xinhai Elementary School"
                                         }
                                     },
                                     "FareBufferZoneDestination": {
@@ -33097,8 +33078,8 @@
                                     "FareBufferZoneDestination": {
                                         "DestinationStopID": "54649",
                                         "DestinationStopName": {
-                                            "Zh_tw": "泰北中學",
-                                            "En": "Taibei High School"
+                                            "Zh_tw": "泰北國際雙語學校",
+                                            "En": "TAIBEI International Bilingual School"
                                         }
                                     }
                                 },
@@ -36680,8 +36661,8 @@
                                     "FareBufferZoneOrigin": {
                                         "OriginStopID": "54672",
                                         "OriginStopName": {
-                                            "Zh_tw": "泰北中學",
-                                            "En": "Taibei High School"
+                                            "Zh_tw": "泰北國際雙語學校",
+                                            "En": "TAIBEI International Bilingual School"
                                         }
                                     },
                                     "FareBufferZoneDestination": {
@@ -52288,25 +52269,6 @@
                                         "OriginStopName": {
                                             "Zh_tw": "復興南路口",
                                             "En": "Fuxing S. Rd. Entrance"
-                                        }
-                                    },
-                                    "FareBufferZoneDestination": {
-                                        "DestinationStopID": "22190",
-                                        "DestinationStopName": {
-                                            "Zh_tw": "青峰活動中心",
-                                            "En": "Qingfeng Activity Center"
-                                        }
-                                    }
-                                },
-                                {
-                                    "ZoneID": "",
-                                    "SectionSequence": "3",
-                                    "Direction": "1",
-                                    "FareBufferZoneOrigin": {
-                                        "OriginStopID": "22191",
-                                        "OriginStopName": {
-                                            "Zh_tw": "辛亥國小",
-                                            "En": "Xinhai Elementary School"
                                         }
                                     },
                                     "FareBufferZoneDestination": {
@@ -78025,7 +77987,7 @@
         }
     ],
     "newtaipei": [
-        "2026-12-04T01:25:08.861+08:00",
+        "2026-12-05T01:05:09.984+08:00",
         "86400",
         "NWT",
         {
