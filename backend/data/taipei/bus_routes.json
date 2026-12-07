@@ -4,7 +4,7 @@
             "name": "台北市",
             "CenterName": "台北市公車動態資訊中心"
         },
-        "UpdateTime": "2026/12/06 09:01:27",
+        "UpdateTime": "2026/12/07 09:01:27",
         "CoordinateSystem": "WGS84"
     },
     "BusInfo": [
@@ -730,20 +730,20 @@
             "departureEn": "Luzhou",
             "destinationZh": "捷運善導寺站",
             "destinationEn": "MRT Shandao Temple Sta.",
-            "realSequence": "26",
-            "distance": "32",
+            "realSequence": "25",
+            "distance": "22.3",
             "goFirstBusTime": "0530",
             "backFirstBusTime": "0530",
-            "goLastBusTime": "2230",
-            "backLastBusTime": "2230",
+            "goLastBusTime": "2200",
+            "backLastBusTime": "2200",
             "busTimeDesc": "",
             "peakHeadway": "",
             "offPeakHeadway": "",
             "headwayDesc": "",
             "holidayGoFirstBusTime": "0530",
             "holidayBackFirstBusTime": "0530",
-            "holidayGoLastBusTime": "2230",
-            "holidayBackLastBusTime": "2230",
+            "holidayGoLastBusTime": "2200",
+            "holidayBackLastBusTime": "2200",
             "holidayBusTimeDesc": "",
             "holidayPeakHeadway": "",
             "holidayOffPeakHeadway": "",
@@ -754,7 +754,7 @@
             "ticketPriceDescriptionEn": "2 segments",
             "ttiaPathId": "0232000",
             "roadMapUrl": "https://ebus.gov.taipei/MapOverview?nid=0100023200",
-            "genus": "02;01"
+            "genus": "01;02"
         },
         {
             "Id": 10417,
