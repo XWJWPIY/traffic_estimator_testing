@@ -5,7 +5,7 @@
                 "name": "台北市",
                 "CenterName": "台北市公車動態資訊中心"
             },
-            "UpdateTime": "2026/12/08 14:46:02",
+            "UpdateTime": "2026/12/09 12:01:27",
             "CoordinateSystem": "WGS84"
         },
         "BusInfo": [
@@ -489406,7 +489406,7 @@
                 "name": "台北市",
                 "CenterName": "台北市公車動態資訊中心"
             },
-            "UpdateTime": "2026/12/08 14:46:05",
+            "UpdateTime": "2026/12/09 12:01:27",
             "CoordinateSystem": "WGS84"
         },
         "BusInfo": [
@@ -854902,14 +854902,14 @@
             {
                 "Id": 161433,
                 "routeId": 16942,
-                "nameZh": "茶葉博物館",
-                "nameEn": "Tea Museum",
+                "nameZh": "坪林茶葉博物館",
+                "nameEn": "Pinglin Tea industry Museum",
                 "seqNo": 13,
                 "pgp": "0",
                 "longitude": "121.712267",
                 "latitude": "24.934581",
                 "goBack": "1",
-                "address": "茶葉博物館(向北)",
+                "address": "水聳淒坑19-1號(向北)",
                 "stopLocationId": 72271,
                 "showLon": "121.712267",
                 "showLat": "24.934581",
@@ -854953,8 +854953,8 @@
             {
                 "Id": 161434,
                 "routeId": 16943,
-                "nameZh": "茶葉博物館",
-                "nameEn": "Tea Museum",
+                "nameZh": "坪林茶葉博物館",
+                "nameEn": "Pinglin Tea industry Museum",
                 "seqNo": 1,
                 "pgp": "0",
                 "longitude": "121.7121079",
