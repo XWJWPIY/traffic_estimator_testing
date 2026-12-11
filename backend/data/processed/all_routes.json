@@ -2999,6 +2999,18 @@
         "City": "newtaipei",
         "OtherRouteName": null
     },
+    "968": {
+        "RouteName": "968",
+        "BusType": "一般公車",
+        "City": "newtaipei",
+        "OtherRouteName": null
+    },
+    "969": {
+        "RouteName": "969",
+        "BusType": "一般公車",
+        "City": "newtaipei",
+        "OtherRouteName": null
+    },
     "981": {
         "RouteName": "981",
         "BusType": "幹線公車",
