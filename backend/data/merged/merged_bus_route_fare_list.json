@@ -1,6 +1,6 @@
 {
     "taipei": [
-        "2026-12-13T01:05:09.988+08:00",
+        "2026-12-14T01:15:10.873+08:00",
         "86400",
         "TPE",
         {
@@ -77987,7 +77987,7 @@
         }
     ],
     "newtaipei": [
-        "2026-12-13T01:25:09.126+08:00",
+        "2026-12-14T01:15:10.935+08:00",
         "86400",
         "NWT",
         {
@@ -183342,7 +183342,7 @@
                     "OperatorID": "16182",
                     "SubRouteID": "162662",
                     "SubRouteName": {
-                        "Zh_tw": "968坪林茶葉博物館",
+                        "Zh_tw": "968坪林茶業博物館",
                         "En": "968 Pinglin Tea industry Museum"
                     },
                     "FarePricingType": "SectionFare",
@@ -183434,7 +183434,7 @@
                     "OperatorID": "16182",
                     "SubRouteID": "162663",
                     "SubRouteName": {
-                        "Zh_tw": "969坪林茶葉博物館",
+                        "Zh_tw": "969坪林茶業博物館",
                         "En": "969 Pinglin Tea industry Museum"
                     },
                     "FarePricingType": "SectionFare",
