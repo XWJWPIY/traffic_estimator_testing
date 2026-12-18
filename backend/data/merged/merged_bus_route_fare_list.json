@@ -1,6 +1,6 @@
 {
     "taipei": [
-        "2026-12-18T02:35:59.087+08:00",
+        "2026-12-19T01:15:11.295+08:00",
         "86400",
         "TPE",
         {
@@ -71005,98 +71005,6 @@
                     }
                 },
                 {
-                    "RouteID": "17928",
-                    "RouteName": {
-                        "Zh_tw": "907通勤",
-                        "En": "907CB"
-                    },
-                    "OperatorID": "700",
-                    "SubRouteID": "162432",
-                    "SubRouteName": {
-                        "Zh_tw": "907通勤2100",
-                        "En": "907CB"
-                    },
-                    "FarePricingType": "SectionFare",
-                    "IsFreeBus": "0",
-                    "SectionFare": {
-                        "BufferZones": "",
-                        "Fares": {
-                            "Fare": [
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "1",
-                                    "Price": "15"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "2",
-                                    "Price": "15"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "3",
-                                    "Price": "8"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "4",
-                                    "Price": "8"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "5",
-                                    "Price": "8"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "7",
-                                    "Price": "8"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "9",
-                                    "Price": "15"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "1",
-                                    "Price": "15"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "2",
-                                    "Price": "12"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "3",
-                                    "Price": "8"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "4",
-                                    "Price": "8"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "5",
-                                    "Price": "8"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "7",
-                                    "Price": "8"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "9",
-                                    "Price": "12"
-                                }
-                            ]
-                        }
-                    }
-                },
-                {
                     "RouteID": "15334",
                     "RouteName": {
                         "Zh_tw": "北環幹線",
@@ -77987,7 +77895,7 @@
         }
     ],
     "newtaipei": [
-        "2026-12-18T02:35:59.203+08:00",
+        "2026-12-19T01:25:08.643+08:00",
         "86400",
         "NWT",
         {
