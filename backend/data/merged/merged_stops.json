@@ -5,7 +5,7 @@
                 "name": "台北市",
                 "CenterName": "台北市公車動態資訊中心"
             },
-            "UpdateTime": "2026/12/21 07:01:27",
+            "UpdateTime": "2026/12/22 10:01:27",
             "CoordinateSystem": "WGS84"
         },
         "BusInfo": [
@@ -199320,13 +199320,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 25,
                 "pgp": "0",
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -199337,13 +199337,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 0,
                 "pgp": "0",
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "0",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -199796,13 +199796,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 56,
                 "pgp": null,
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -200017,13 +200017,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 0,
                 "pgp": "0",
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "0",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -200697,13 +200697,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 58,
                 "pgp": null,
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -203196,13 +203196,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 96,
                 "pgp": null,
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -204862,13 +204862,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 53,
                 "pgp": null,
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -205780,13 +205780,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 61,
                 "pgp": null,
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -207565,13 +207565,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 60,
                 "pgp": null,
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -211186,13 +211186,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 69,
                 "pgp": null,
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -212563,13 +212563,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 65,
                 "pgp": null,
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -213141,13 +213141,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 14,
                 "pgp": null,
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -383139,13 +383139,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 70,
                 "pgp": null,
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -388732,13 +388732,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 88,
                 "pgp": null,
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -408571,13 +408571,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 73,
                 "pgp": "0",
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -423191,13 +423191,13 @@
                 "nameEn": "Daxing St. Entrance",
                 "seqNo": 24,
                 "pgp": "0",
-                "longitude": "121.499403",
-                "latitude": "25.130578",
+                "longitude": "121.49946839525596",
+                "latitude": "25.13065443351752",
                 "goBack": "1",
                 "address": "北投路二段7號對面(向北)",
                 "stopLocationId": 45,
-                "showLon": "121.499403",
-                "showLat": "25.130578",
+                "showLon": "121.49946839525596",
+                "showLat": "25.13065443351752",
                 "vector": "999",
                 "bearing": "NW"
             },
@@ -489440,7 +489440,7 @@
                 "name": "台北市",
                 "CenterName": "台北市公車動態資訊中心"
             },
-            "UpdateTime": "2026/12/21 07:42:55",
+            "UpdateTime": "2026/12/22 09:46:05",
             "CoordinateSystem": "WGS84"
         },
         "BusInfo": [
@@ -564323,7 +564323,7 @@
                 "showLon": "121.5405279",
                 "showLat": "24.95347027",
                 "vector": null,
-                "bearing": "NW"
+                "bearing": "N"
             },
             {
                 "Id": 121985,
@@ -571904,7 +571904,7 @@
                 "showLon": "121.5405279",
                 "showLat": "24.95347027",
                 "vector": null,
-                "bearing": "NW"
+                "bearing": "N"
             },
             {
                 "Id": 123486,
@@ -582813,7 +582813,7 @@
                 "longitude": "121.4666724",
                 "latitude": "24.989782",
                 "goBack": "0",
-                "address": "新北市土城區延和路100號",
+                "address": "土城區延和路61號(向南)",
                 "stopLocationId": 72589,
                 "showLon": "121.4666724",
                 "showLat": "24.989782",
@@ -591573,7 +591573,7 @@
                 "showLon": "121.5405279",
                 "showLat": "24.95347027",
                 "vector": null,
-                "bearing": "NW"
+                "bearing": "N"
             },
             {
                 "Id": 148647,
@@ -612806,7 +612806,7 @@
                 "showLon": "121.45064",
                 "showLat": "25.13455",
                 "vector": "",
-                "bearing": "N"
+                "bearing": "NW"
             },
             {
                 "Id": 131591,
@@ -616801,7 +616801,7 @@
                 "showLon": "121.45064",
                 "showLat": "25.13455",
                 "vector": null,
-                "bearing": "N"
+                "bearing": "NW"
             },
             {
                 "Id": 131856,
@@ -619997,7 +619997,7 @@
                 "showLon": "121.45064",
                 "showLat": "25.13455",
                 "vector": "",
-                "bearing": "N"
+                "bearing": "NW"
             },
             {
                 "Id": 132748,
@@ -665536,7 +665536,7 @@
                 "showLon": "121.5405279",
                 "showLat": "24.95347027",
                 "vector": null,
-                "bearing": "NW"
+                "bearing": "N"
             },
             {
                 "Id": 138954,
@@ -687330,7 +687330,7 @@
                 "showLon": "121.5405279",
                 "showLat": "24.95347027",
                 "vector": null,
-                "bearing": "NW"
+                "bearing": "N"
             },
             {
                 "Id": 140557,
@@ -689608,7 +689608,7 @@
                 "showLon": "121.5405279",
                 "showLat": "24.95347027",
                 "vector": null,
-                "bearing": "NW"
+                "bearing": "N"
             },
             {
                 "Id": 140667,
@@ -692430,7 +692430,7 @@
                 "showLon": "121.5405279",
                 "showLat": "24.95347027",
                 "vector": null,
-                "bearing": "NW"
+                "bearing": "N"
             },
             {
                 "Id": 140819,
@@ -734078,7 +734078,7 @@
                 "showLon": "121.45064",
                 "showLat": "25.13455",
                 "vector": "",
-                "bearing": "N"
+                "bearing": "NW"
             },
             {
                 "Id": 147860,
@@ -735710,7 +735710,7 @@
                 "showLon": "121.45064",
                 "showLat": "25.13455",
                 "vector": "",
-                "bearing": "N"
+                "bearing": "NW"
             },
             {
                 "Id": 147936,
@@ -748421,7 +748421,7 @@
                 "longitude": "121.4666724",
                 "latitude": "24.989782",
                 "goBack": "0",
-                "address": "新北市土城區延和路100號(向南)",
+                "address": "土城區延和路61號(向南)",
                 "stopLocationId": 72589,
                 "showLon": "121.4666724",
                 "showLat": "24.989782",
@@ -839337,7 +839337,7 @@
                 "longitude": "121.4666724",
                 "latitude": "24.989782",
                 "goBack": "1",
-                "address": "新北市土城區延和路100號",
+                "address": "土城區延和路61號(向南)",
                 "stopLocationId": 72589,
                 "showLon": "121.4666724",
                 "showLat": "24.989782",
@@ -892354,7 +892354,7 @@
                 "longitude": "121.4666724",
                 "latitude": "24.989782",
                 "goBack": "1",
-                "address": "新北市土城區延和路100號",
+                "address": "土城區延和路61號(向南)",
                 "stopLocationId": 72589,
                 "showLon": "121.4666724",
                 "showLat": "24.989782",
@@ -959484,7 +959484,7 @@
                 "showLon": "121.5405279",
                 "showLat": "24.95347027",
                 "vector": "999",
-                "bearing": "NW"
+                "bearing": "N"
             },
             {
                 "Id": 186707,
@@ -990486,7 +990486,7 @@
                 "showLon": "121.45064",
                 "showLat": "25.13455",
                 "vector": "",
-                "bearing": "N"
+                "bearing": "NW"
             },
             {
                 "Id": 196335,
@@ -1024038,7 +1024038,7 @@
                 "showLon": "121.45064",
                 "showLat": "25.13455",
                 "vector": "999",
-                "bearing": "N"
+                "bearing": "NW"
             },
             {
                 "Id": 207570,
