@@ -5,7 +5,7 @@
                 "name": "台北市",
                 "CenterName": "台北市公車動態資訊中心"
             },
-            "UpdateTime": "2026/12/25 07:33:50",
+            "UpdateTime": "2026/12/26 07:37:53",
             "CoordinateSystem": "WGS84"
         },
         "BusInfo": [
@@ -338497,7 +338497,7 @@
                 "routeId": 11841,
                 "nameZh": "南港機廠",
                 "nameEn": "Nangang Depot",
-                "seqNo": 17,
+                "seqNo": 16,
                 "pgp": null,
                 "longitude": "121.60111276224704",
                 "latitude": "25.051558036997456",
@@ -338531,7 +338531,7 @@
                 "routeId": 11842,
                 "nameZh": "南港機廠",
                 "nameEn": "Nangang Depot",
-                "seqNo": 17,
+                "seqNo": 16,
                 "pgp": null,
                 "longitude": "121.60111276224704",
                 "latitude": "25.051558036997456",
@@ -489488,7 +489488,7 @@
                 "routeId": 11841,
                 "nameZh": "衛生福利部",
                 "nameEn": "Ministry of Health and Welfare",
-                "seqNo": 16,
+                "seqNo": 17,
                 "pgp": "0",
                 "longitude": "121.597004",
                 "latitude": "25.05109207",
@@ -489505,7 +489505,7 @@
                 "routeId": 11842,
                 "nameZh": "衛生福利部",
                 "nameEn": "Ministry of Health and Welfare",
-                "seqNo": 16,
+                "seqNo": 17,
                 "pgp": "0",
                 "longitude": "121.597004",
                 "latitude": "25.05109207",
@@ -489576,7 +489576,7 @@
                 "name": "台北市",
                 "CenterName": "台北市公車動態資訊中心"
             },
-            "UpdateTime": "2026/12/25 07:33:49",
+            "UpdateTime": "2026/12/26 06:42:55",
             "CoordinateSystem": "WGS84"
         },
         "BusInfo": [
