@@ -4307,6 +4307,12 @@
         "City": "newtaipei",
         "OtherRouteName": null
     },
+    "三峽-臺北車站": {
+        "RouteName": "三峽-臺北車站",
+        "BusType": "跳蛙公車",
+        "City": "newtaipei",
+        "OtherRouteName": null
+    },
     "三芝-馬偕醫學大學": {
         "RouteName": "三芝-馬偕醫學大學",
         "BusType": "跳蛙公車",
