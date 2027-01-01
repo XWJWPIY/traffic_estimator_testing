@@ -1,6 +1,6 @@
 {
     "taipei": [
-        "2026-12-31T01:25:10.307+08:00",
+        "2027-01-01T02:35:59.373+08:00",
         "86400",
         "TPE",
         {
@@ -77895,7 +77895,7 @@
         }
     ],
     "newtaipei": [
-        "2026-12-31T02:35:58.457+08:00",
+        "2027-01-01T01:05:11.172+08:00",
         "86400",
         "NWT",
         {
@@ -103415,13 +103415,13 @@
                 {
                     "RouteID": "16794",
                     "RouteName": {
-                        "Zh_tw": "F123-0640",
-                        "En": "F123-0640"
+                        "Zh_tw": "F123",
+                        "En": "F123"
                     },
                     "OperatorID": "16230",
                     "SubRouteID": "157921",
                     "SubRouteName": {
-                        "Zh_tw": "F123假日",
+                        "Zh_tw": "F123",
                         "En": "F123"
                     },
                     "FarePricingType": "SectionFare",
@@ -103507,106 +103507,14 @@
                 {
                     "RouteID": "16795",
                     "RouteName": {
-                        "Zh_tw": "F123-1205",
-                        "En": "F123-1205"
+                        "Zh_tw": "F123米",
+                        "En": "F123米"
                     },
                     "OperatorID": "16230",
                     "SubRouteID": "157922",
                     "SubRouteName": {
-                        "Zh_tw": "F123-1205",
-                        "En": "F123-1205"
-                    },
-                    "FarePricingType": "SectionFare",
-                    "IsFreeBus": "1",
-                    "SectionFare": {
-                        "BufferZones": "",
-                        "Fares": {
-                            "Fare": [
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                }
-                            ]
-                        }
-                    }
-                },
-                {
-                    "RouteID": "16796",
-                    "RouteName": {
-                        "Zh_tw": "F123-1525",
-                        "En": "F123-1525"
-                    },
-                    "OperatorID": "16230",
-                    "SubRouteID": "157923",
-                    "SubRouteName": {
-                        "Zh_tw": "F123-1525",
-                        "En": "F123-1525"
+                        "Zh_tw": "F123米",
+                        "En": "F123Mi"
                     },
                     "FarePricingType": "SectionFare",
                     "IsFreeBus": "1",
@@ -103691,14 +103599,106 @@
                 {
                     "RouteID": "16797",
                     "RouteName": {
-                        "Zh_tw": "F123八療",
-                        "En": "F123八療"
+                        "Zh_tw": "F123區",
+                        "En": "F123區"
                     },
                     "OperatorID": "16230",
                     "SubRouteID": "157924",
                     "SubRouteName": {
-                        "Zh_tw": "F123八療",
+                        "Zh_tw": "F123區",
                         "En": "F123"
+                    },
+                    "FarePricingType": "SectionFare",
+                    "IsFreeBus": "1",
+                    "SectionFare": {
+                        "BufferZones": "",
+                        "Fares": {
+                            "Fare": [
+                                {
+                                    "TicketType": "1",
+                                    "FareClass": "1",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "1",
+                                    "FareClass": "2",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "1",
+                                    "FareClass": "3",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "1",
+                                    "FareClass": "4",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "1",
+                                    "FareClass": "5",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "1",
+                                    "FareClass": "7",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "1",
+                                    "FareClass": "9",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "3",
+                                    "FareClass": "1",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "3",
+                                    "FareClass": "2",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "3",
+                                    "FareClass": "3",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "3",
+                                    "FareClass": "4",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "3",
+                                    "FareClass": "5",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "3",
+                                    "FareClass": "7",
+                                    "Price": "0"
+                                },
+                                {
+                                    "TicketType": "3",
+                                    "FareClass": "9",
+                                    "Price": "0"
+                                }
+                            ]
+                        }
+                    }
+                },
+                {
+                    "RouteID": "16798",
+                    "RouteName": {
+                        "Zh_tw": "F125",
+                        "En": "F125"
+                    },
+                    "OperatorID": "16230",
+                    "SubRouteID": "157925",
+                    "SubRouteName": {
+                        "Zh_tw": "F125",
+                        "En": "F125"
                     },
                     "FarePricingType": "SectionFare",
                     "IsFreeBus": "1",
@@ -103789,100 +103789,8 @@
                     "OperatorID": "16230",
                     "SubRouteID": "157927",
                     "SubRouteName": {
-                        "Zh_tw": "F126八里分駐所",
-                        "En": "F126 Bali Police Station"
-                    },
-                    "FarePricingType": "SectionFare",
-                    "IsFreeBus": "1",
-                    "SectionFare": {
-                        "BufferZones": "",
-                        "Fares": {
-                            "Fare": [
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                }
-                            ]
-                        }
-                    }
-                },
-                {
-                    "RouteID": "16802",
-                    "RouteName": {
-                        "Zh_tw": "F126江厝",
-                        "En": "F126jiangcuo"
-                    },
-                    "OperatorID": "16230",
-                    "SubRouteID": "157929",
-                    "SubRouteName": {
-                        "Zh_tw": "F126江厝八里分駐所",
-                        "En": "F126 Jiangcuo Bali Police Station"
+                        "Zh_tw": "F126",
+                        "En": "F126"
                     },
                     "FarePricingType": "SectionFare",
                     "IsFreeBus": "1",
@@ -130812,190 +130720,6 @@
                     "SubRouteName": {
                         "Zh_tw": "F135關渡國中(關渡醫院)",
                         "En": "F135\tGuandu Junior High School (Guandu Hospital)"
-                    },
-                    "FarePricingType": "SectionFare",
-                    "IsFreeBus": "1",
-                    "SectionFare": {
-                        "BufferZones": "",
-                        "Fares": {
-                            "Fare": [
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                }
-                            ]
-                        }
-                    }
-                },
-                {
-                    "RouteID": "16800",
-                    "RouteName": {
-                        "Zh_tw": "F126",
-                        "En": "F126"
-                    },
-                    "OperatorID": "16230",
-                    "SubRouteID": "158975",
-                    "SubRouteName": {
-                        "Zh_tw": "F126長庚醫院",
-                        "En": "F126 Chang-Gung Memorial Hospita"
-                    },
-                    "FarePricingType": "SectionFare",
-                    "IsFreeBus": "1",
-                    "SectionFare": {
-                        "BufferZones": "",
-                        "Fares": {
-                            "Fare": [
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                }
-                            ]
-                        }
-                    }
-                },
-                {
-                    "RouteID": "16802",
-                    "RouteName": {
-                        "Zh_tw": "F126江厝",
-                        "En": "F126jiangcuo"
-                    },
-                    "OperatorID": "16230",
-                    "SubRouteID": "158976",
-                    "SubRouteName": {
-                        "Zh_tw": "F126江厝長庚醫院",
-                        "En": "F126 Jiangcuo Chang-Gung Memorial Hospita"
                     },
                     "FarePricingType": "SectionFare",
                     "IsFreeBus": "1",
@@ -169837,14 +169561,14 @@
                 {
                     "RouteID": "16794",
                     "RouteName": {
-                        "Zh_tw": "F123-0640",
-                        "En": "F123-0640"
+                        "Zh_tw": "F123",
+                        "En": "F123"
                     },
                     "OperatorID": "16230",
                     "SubRouteID": "162158",
                     "SubRouteName": {
-                        "Zh_tw": "F123平日",
-                        "En": "F123"
+                        "Zh_tw": "F123米倉",
+                        "En": "F123 Micang"
                     },
                     "FarePricingType": "SectionFare",
                     "IsFreeBus": "1",
@@ -170305,190 +170029,6 @@
                     "SubRouteName": {
                         "Zh_tw": "F902新興路",
                         "En": "F902 Xinxing Rd."
-                    },
-                    "FarePricingType": "SectionFare",
-                    "IsFreeBus": "1",
-                    "SectionFare": {
-                        "BufferZones": "",
-                        "Fares": {
-                            "Fare": [
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                }
-                            ]
-                        }
-                    }
-                },
-                {
-                    "RouteID": "19658",
-                    "RouteName": {
-                        "Zh_tw": "F126經里中",
-                        "En": "F126BJS"
-                    },
-                    "OperatorID": "16230",
-                    "SubRouteID": "162257",
-                    "SubRouteName": {
-                        "Zh_tw": "F126經里中去",
-                        "En": "F126 BJS Go"
-                    },
-                    "FarePricingType": "SectionFare",
-                    "IsFreeBus": "1",
-                    "SectionFare": {
-                        "BufferZones": "",
-                        "Fares": {
-                            "Fare": [
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                }
-                            ]
-                        }
-                    }
-                },
-                {
-                    "RouteID": "19658",
-                    "RouteName": {
-                        "Zh_tw": "F126經里中",
-                        "En": "F126BJS"
-                    },
-                    "OperatorID": "16230",
-                    "SubRouteID": "162258",
-                    "SubRouteName": {
-                        "Zh_tw": "F126經里中返",
-                        "En": "F126 BJS Back"
                     },
                     "FarePricingType": "SectionFare",
                     "IsFreeBus": "1",
@@ -176550,108 +176090,16 @@
                     }
                 },
                 {
-                    "RouteID": "19773",
-                    "RouteName": {
-                        "Zh_tw": "F123下罟經八療",
-                        "En": "F123Xiagu-Bali Sanatorium"
-                    },
-                    "OperatorID": "16230",
-                    "SubRouteID": "162502",
-                    "SubRouteName": {
-                        "Zh_tw": "F123下罟經八療",
-                        "En": "F123 Xiagu-Bali Sanatorium"
-                    },
-                    "FarePricingType": "SectionFare",
-                    "IsFreeBus": "1",
-                    "SectionFare": {
-                        "BufferZones": "",
-                        "Fares": {
-                            "Fare": [
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "1",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "1",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "2",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "3",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "4",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "5",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "7",
-                                    "Price": "0"
-                                },
-                                {
-                                    "TicketType": "3",
-                                    "FareClass": "9",
-                                    "Price": "0"
-                                }
-                            ]
-                        }
-                    }
-                },
-                {
                     "RouteID": "19774",
                     "RouteName": {
-                        "Zh_tw": "F123十三行文化公園經八療",
-                        "En": "F123Shihsanhang Culture Park-Bali Sanatorium"
+                        "Zh_tw": "F122區",
+                        "En": "F122 Shuttle"
                     },
                     "OperatorID": "16230",
                     "SubRouteID": "162503",
                     "SubRouteName": {
-                        "Zh_tw": "F123十三行文化公園經八療",
-                        "En": "F123 Shihsanhang Culture Park-Bali Sanatorium"
+                        "Zh_tw": "F122區",
+                        "En": "F122 Shuttle"
                     },
                     "FarePricingType": "SectionFare",
                     "IsFreeBus": "1",

@@ -3137,56 +3137,38 @@
         "City": "newtaipei",
         "OtherRouteName": null
     },
-    "F123-0640": {
-        "RouteName": "F123-0640",
+    "F122區": {
+        "RouteName": "F122區",
         "BusType": "新北市新巴士",
         "City": "newtaipei",
         "OtherRouteName": null
     },
-    "F123-1205": {
-        "RouteName": "F123-1205",
+    "F123": {
+        "RouteName": "F123",
         "BusType": "新北市新巴士",
         "City": "newtaipei",
         "OtherRouteName": null
     },
-    "F123-1525": {
-        "RouteName": "F123-1525",
+    "F123區": {
+        "RouteName": "F123區",
         "BusType": "新北市新巴士",
         "City": "newtaipei",
         "OtherRouteName": null
     },
-    "F123下罟經八療": {
-        "RouteName": "F123下罟經八療",
+    "F123米": {
+        "RouteName": "F123米",
         "BusType": "新北市新巴士",
         "City": "newtaipei",
         "OtherRouteName": null
     },
-    "F123八療": {
-        "RouteName": "F123八療",
-        "BusType": "新北市新巴士",
-        "City": "newtaipei",
-        "OtherRouteName": null
-    },
-    "F123十三行文化公園經八療": {
-        "RouteName": "F123十三行文化公園經八療",
+    "F125": {
+        "RouteName": "F125",
         "BusType": "新北市新巴士",
         "City": "newtaipei",
         "OtherRouteName": null
     },
     "F126": {
         "RouteName": "F126",
-        "BusType": "新北市新巴士",
-        "City": "newtaipei",
-        "OtherRouteName": null
-    },
-    "F126江厝": {
-        "RouteName": "F126江厝",
-        "BusType": "新北市新巴士",
-        "City": "newtaipei",
-        "OtherRouteName": null
-    },
-    "F126經里中": {
-        "RouteName": "F126經里中",
         "BusType": "新北市新巴士",
         "City": "newtaipei",
         "OtherRouteName": null
